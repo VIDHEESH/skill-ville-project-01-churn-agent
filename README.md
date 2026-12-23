@@ -75,7 +75,7 @@ Forecasts daily net revenue from **November 1, 2026** through **November 29, 202
 ---
 
 ## Fixes Applied While Running
-- Added the `user:` prefix to `PRINCIPAL_EMAIL` in `.env` (`user:vidheesh1@gmail.com`) so `gcloud` IAM bindings succeeded.
+- Added the `user:` prefix to `PRINCIPAL_EMAIL` in `.env` (`user:user@gmail.com`) so `gcloud` IAM bindings succeeded.
 - Replaced `AS rows` with `AS row_count` in `infra/02_load_bigquery_dataset.sh` verification query to avoid the BigQuery reserved keyword syntax error.
 - Removed `auto_class_weights` from `bigframes.ml.ensemble.XGBClassifier` (BigFrames 2.0 compatibility) and switched to `bpd.options.compute.allow_large_results`.
 - Authorized Dataproc Serverless End User Credentials (EUC) via OAuth before launching the Spark Connect session.
