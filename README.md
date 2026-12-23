@@ -41,6 +41,14 @@ The top features driving customer churn (ranked by Mean Absolute Attribution) ar
 | **2** | 404 | $192.76 | 138.3 | **67.9%** | 43.8% |
 | **3** | 1,107 | **$2,943.36** | **21.0** | 8.3% | **2.2%** |
 
+### 4. 30-Day Regional Net Revenue Forecast (`ARIMA_PLUS`, 95% CI)
+Forecasts daily net revenue from **November 1, 2026** through **November 29, 2026** with weekly seasonality:
+- **North America:** ~$5,900 – $7,800 / day
+- **Europe:** ~$3,800 – $4,750 / day
+- **APAC:** ~$2,550 – $3,250 / day
+- **LATAM:** ~$900 – $1,500 / day
+```[cite: 1, 2]
+
 ---
 
 ## Screenshots
@@ -78,3 +86,25 @@ The top features driving customer churn (ranked by Mean Absolute Attribution) ar
 - `01_day_in_the_life_dsa_walkthrough.ipynb` — Executed notebook with outputs.
 - `SKILL.md` — Reusable Agent Skill definition.
 - `screenshots/` — Execution outputs, evaluation metrics, and forecast charts.
+
+'''
+python3 telecom_tariff_churn_extension.py
+=== Telecom Churn Summary by Tariff Plan ===
+ current_plan  customers  avg_bill_usd  avg_overages  churn_rate_pct
+   Basic_10GB          7         45.70          2.43            71.4
+Standard_30GB          8         61.24          1.88            37.5
+Unlimited_Pro          5         79.99          0.00             0.0
+
+=== Tariff Plan Upgrade Recommendations (Over-Limit) ===
+customer_id  current_plan  data_usage_gb  overage_count_90d  churned       recommended_action
+   TEL-1002    Basic_10GB           14.8                  3        1 Upgrade -> Standard_30GB
+   TEL-1004 Standard_30GB           42.5                  4        1 Upgrade -> Unlimited_Pro
+   TEL-1006    Basic_10GB           16.1                  5        1 Upgrade -> Standard_30GB
+   TEL-1009    Basic_10GB           12.7                  2        1 Upgrade -> Standard_30GB
+   TEL-1010 Standard_30GB           36.4                  2        0 Upgrade -> Unlimited_Pro
+   TEL-1012    Basic_10GB           18.9                  4        1 Upgrade -> Standard_30GB
+   TEL-1014 Standard_30GB           39.2                  3        1 Upgrade -> Unlimited_Pro
+   TEL-1017    Basic_10GB           13.9                  3        1 Upgrade -> Standard_30GB
+   TEL-1020 Standard_30GB           44.1                  4        1 Upgrade -> Unlimited_Pro
+
+  '''
