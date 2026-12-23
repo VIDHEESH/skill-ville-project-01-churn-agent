@@ -56,7 +56,7 @@ The top features driving customer churn (ranked by Mean Absolute Attribution) ar
 ![Per-customer Explainable AI](screenshots/Per-customer%20Explainable%20AI.png)
 
 ### 30-Day Regional Net Revenue Forecast (BigQuery ML ARIMA_PLUS, 95% CI)
-![30-Day Revenue Forecast](screenshots/30-Day Regional Net Revenue Forecast (BigQuery ML ARIMA_PLUS, 95% CI).png)
+![30-Day Revenue Forecast](screenshots/30-Day%20Regional%20Net%20Revenue%20Forecast%20(BigQuery%20ML%20ARIMA_PLUS%2C%2095%25%20CI).png)
 ![30-Day Revenue Forecast Dates](screenshots/30-Day%20Regional%20Net%20Revenue%20Forecast%20(BigQuery%20ML%20ARIMA_PLUS%2C%2095%25%20CI)1.png)
 
 ### Dataproc Spark Session & Customer Segmentation
