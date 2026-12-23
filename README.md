@@ -47,8 +47,6 @@ Forecasts daily net revenue from **November 1, 2026** through **November 29, 202
 - **Europe:** ~$3,800 – $4,750 / day
 - **APAC:** ~$2,550 – $3,250 / day
 - **LATAM:** ~$900 – $1,500 / day
-```[cite: 1, 2]
-
 ---
 
 ## Screenshots
