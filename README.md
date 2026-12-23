@@ -84,7 +84,17 @@ Forecasts daily net revenue from **November 1, 2026** through **November 29, 202
 - `01_day_in_the_life_dsa_walkthrough.ipynb` — Executed notebook with outputs.
 - `SKILL.md` — Reusable Agent Skill definition.
 - `screenshots/` — Execution outputs, evaluation metrics, and forecast charts.
-```
+
+---
+
+## Extension: Telecom Billing & Tariff Plan Churn Use Case
+
+To extend the base AuraRetail lab to a new domain and dataset, this repo adds a **Telecom Tariff Plan Churn & Right-Sizing** extension using the same feature-engineering and churn-risk logic:
+
+- **New Dataset:** `data/telecom_tariff_churn.csv` — customer billing, data utilization, overage counts, support escalations, payment recency, and churn labels across `Basic_10GB`, `Standard_30GB`, and `Unlimited_Pro` plans.
+- **Extension Script:** `telecom_tariff_churn_extension.py` — computes data utilization ratios, flags over-limit subscribers, summarizes churn rates by tariff tier, and generates automated plan upgrade recommendations (`Upgrade -> Standard_30GB` / `Upgrade -> Unlimited_Pro`).
+
+```text
 python3 telecom_tariff_churn_extension.py
 === Telecom Churn Summary by Tariff Plan ===
  current_plan  customers  avg_bill_usd  avg_overages  churn_rate_pct
@@ -103,4 +113,3 @@ customer_id  current_plan  data_usage_gb  overage_count_90d  churned       recom
    TEL-1014 Standard_30GB           39.2                  3        1 Upgrade -> Unlimited_Pro
    TEL-1017    Basic_10GB           13.9                  3        1 Upgrade -> Standard_30GB
    TEL-1020 Standard_30GB           44.1                  4        1 Upgrade -> Unlimited_Pro
-```
